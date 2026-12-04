@@ -1,9 +1,12 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": ["config:recommended", "schedule:automergeDaily", ":dependencyDashboard"],
-  "dependencyDashboard": {
-    "labels": ["renovate"]
-  },
+  "description": "CI minutes are limited: one grouped pull request for all minor and patch updates, created and rebased only on Monday mornings.",
+  "extends": ["config:recommended", "schedule:automergeDaily", "group:allNonMajor"],
+  "dependencyDashboard": false,
+  "timezone": "Europe/Berlin",
+  "schedule": ["* 0-5 * * 1"],
+  "updateNotScheduled": false,
+  "minimumReleaseAge": "2 days",
   "customManagers": [
     {
       "customType": "regex",

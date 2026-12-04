@@ -178,11 +178,12 @@ restic restore latest --target /tmp/restore --include /etc/node-infra   # restor
 
 ## Updates
 
-[Renovate](https://github.com/renovatebot/renovate) (Mend Renovate App) opens a pull request for every
-new version of what this repository pins: k3s, the wg-easy image
-and the GitHub Actions. Merging it is the release approval; the node applies it like any other change.
+[Renovate](https://github.com/renovatebot/renovate) (Mend Renovate App) opens pull requests for
+new versions of what this repository pins: k3s, the wg-easy image
+and the GitHub Actions. Minor and patch updates come as one grouped pull request, created only on
+Monday mornings (Berlin time); major updates get their own. Merging it is the release approval; the node applies it like any other change.
 Versions in role defaults carry a `# renovate:` comment that tells Renovate where to look
-(`renovate.json`). The Dependency Dashboard issue lists all pending updates.
+(`renovate.json`). There is no Dependency Dashboard issue.
 
 ## Local checks
 
